@@ -48,7 +48,9 @@ function Footer() {
     <footer className="footer">
       <Container>
         <div className="footer-inner">
-          <img src={logo} alt="Hero Travel" className="footer-logo" />
+               <a href="#" className="logo">
+          <img src={logo} alt="Hero Travel" />
+          <span className="logo-text">Hero <span>Travel</span></span></a>
 
           <p className="footer-text">
             Lorem ipsum dolor sit amet consectetur. Nulla sit viverra morbi

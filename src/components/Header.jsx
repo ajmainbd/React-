@@ -15,7 +15,6 @@ function Header() {
   <img src={logo} alt="Hero Travel" />
   <span className="logo-text">Hero <span>Travel</span></span>
 </a>
-          {/* Hamburger icon (shudhu mobile e) */}
           <button
             className="menu-btn"
             onClick={() => setMenuOpen(!menuOpen)}
